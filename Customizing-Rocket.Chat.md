@@ -5,3 +5,6 @@ Let's customize your Rocket.Chat workspace!
 # Home Page
 # Custom Css, tips and tricks
 # Custom Javascript
+# Custom Emojis
+# Custom Sounds
+# Custom Email Messages
